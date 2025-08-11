@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RS VoltCare - Electrical Services</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: Arial, sans-serif; background:#f8f8f8; color:#333;}
+    header {
+      background: #ffb400;
+      color: #000;
+      padding: 1rem;
+      text-align: center;
+    }
+    header img {
+      height: 60px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: black;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {color: white;}
+    .hero {
+      background: url('https://i.ibb.co/C2tHbkD/electrician-hero.jpg') no-repeat center/cover;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h1 {font-size: 2.5rem; text-shadow: 2px 2px #000;}
+    .hero p {font-size: 1.2rem; margin-top: 10px; text-shadow: 1px 1px #000;}
+    section {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff9900;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .service-card img {
+      width: 80px;
+      height: 80px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #ff9900;
+      color: white;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {background: #e68a00;}
+    .feedback {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      background: #000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+    @media(max-width:768px) {
+      .services {flex-direction: column; align-items: center;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://i.ibb.co/7RrkTTh/logo-placeholder.png" alt="RS VoltCare Logo">
+  <h1>RS VoltCare</h1>
+  <p>Affordable UP-wide Electrical Services</p>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#prices">Price List</a>
+    <a href="#contact">Contact</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Reliable & Affordable Electrical Work</h1>
+  <p>Serving all over Uttar Pradesh</p>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-card">
+      <img src="https://i.ibb.co/6Jx8Q8B/wiring.png" alt="Wiring Service">
+      <h3>House Wiring</h3>
+      <p>Professional wiring setup for new and old houses.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://i.ibb.co/bz0hzjQ/repair.png" alt="Repair Service">
+      <h3>Electrical Repair</h3>
+      <p>Quick and safe repair for all electrical issues.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://i.ibb.co/bPzC7Bp/installation.png" alt="Installation">
+      <h3>Appliance Installation</h3>
+      <p>AC, Geyser, and appliance installation at affordable rates.</p>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <h2>Price List (Labour Only)</h2>
+  <table>
+    <tr><th>Service</th><th>Price (₹)</th></tr>
+    <tr><td>Light Point (New Wiring)</td><td>120 – 180</td></tr>
+    <tr><td>Fan Point</td><td>150 – 200</td></tr>
+    <tr><td>Switch Board Installation</td><td>200 – 250</td></tr>
+    <tr><td>Power Socket Point</td><td>180 – 250</td></tr>
+    <tr><td>Tube Light / LED Fitting</td><td>100 – 150</td></tr>
+    <tr><td>AC Point (Wiring & MCB Setup)</td><td>400 – 600</td></tr>
+    <tr><td>Geyser Point</td><td>300 – 450</td></tr>
+    <tr><td>Water Pump Point</td><td>350 – 500</td></tr>
+    <tr><td>Fault Repair (Minor)</td><td>100 – 200</td></tr>
+    <tr><td>Visiting / Inspection Charges</td><td>50 – 100 + travel</td></tr>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Call us: <a href="tel:+916389293604">+91-6389293604</a></p>
+  <p>💬 WhatsApp: <a href="https://wa.me/916389293604">Chat Now</a></p>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section id="feedback">
+  <h2>Customer Feedback</h2>
+  <div class="feedback">
+    <p>“RS VoltCare ne mere ghar ka wiring ka kaam bahut sahi price me aur samay par kiya.” – Anil Kumar</p>
+    <p>“Emergency repair service ke liye best.” – Priya Singh</p>
+  </div>
+</section>
+
+<footer>
+  <p>📍 Banda, Uttar Pradesh | 📞 <a href="tel:+916389293604" style="color:white;">+91-6389293604</a> | 💬 <a href="https://wa.me/916389293604" style="color:#25d366;">WhatsApp</a></p>
+  <p>© 2025 RS VoltCare</p>
+</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/916389293604" target="_blank">💬 WhatsApp Us</a>
+
+</body>
+  </html>
